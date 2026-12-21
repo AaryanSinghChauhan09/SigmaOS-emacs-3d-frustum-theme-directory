@@ -7,7 +7,7 @@ description = "Emacs 3D frustum theme directory"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-emacs-3d-frustum-theme-directory"]
 depends_on = []
 
 [maturity]
