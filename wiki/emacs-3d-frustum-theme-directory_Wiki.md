@@ -4,7 +4,7 @@ Emacs 3D frustum theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-frustum-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
