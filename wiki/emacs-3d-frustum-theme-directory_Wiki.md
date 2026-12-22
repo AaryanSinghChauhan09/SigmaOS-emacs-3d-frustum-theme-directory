@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-frustum-theme-directory Component Wiki
 
-Emacs 3D frustum theme directory
+Emacs 3D frustum theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
